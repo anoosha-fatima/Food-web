@@ -1,0 +1,335 @@
+.navb{
+    background-color: rgb(211, 5, 5);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 3px 4px 5px rgb(41, 40, 40);
+}
+ul{
+    list-style-type: none;  
+}
+.nelem{
+    text-decoration: none;
+    color: black;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+li{
+    font-size: 30px;
+    float: left;
+    padding-left: 30px;
+    margin-left: 50px;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 5px rgb(53, 49, 49);
+}
+.inav{
+    margin-left: 70px;
+    border-radius: 30px;
+    box-shadow: 3px 3px 5px rgb(134, 6, 6);
+}
+input{
+    padding: 13px 13px 13px 45px;
+    border: none;
+    box-shadow: 2px 3px 4px rgb(41, 40, 40);
+    border-radius: 30px;
+    margin-right: 30px;
+    background-image: url(png-clipart-computer-icons-magnifying-glass-magnifying-glass-cartoon-glass-circle.png);
+    background-position: 1px;
+    background-repeat: no-repeat;
+    background-size: 50px;
+}
+a:hover{
+    color: white;
+    text-decoration-line: underline;
+    text-decoration-color: black;
+    text-decoration-thickness: 4px;
+    cursor: pointer;
+}
+.slide{
+    height: 600px;
+}
+.carousel-caption{
+    display: flex;
+    top: 40%;
+}
+.slih5{
+    font-size: 40px;
+    text-shadow: 3px 4px 5px  black;
+    text-transform: capitalize;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+p{
+    text-transform: capitalize;
+    font-size: 18px;
+}
+.iabo{
+    height: 400px;
+    width: 680px;
+}
+.main{
+    display: flex;
+    justify-content: space-around;
+}
+.head4{
+    color: rgb(158, 4, 4);
+    font-size: 19px;
+}
+.chef{
+    width: 300px;
+    height: 160px;
+    border-radius: 30px;
+}
+.one{
+    width: 300px;
+    box-shadow: 5px 5px 10px 5px rgb(124, 116, 116);
+    border-radius: 30px;
+    text-align: center;
+    padding-bottom: 27px;
+}
+h1{
+    text-transform: capitalize;
+    font-size: 32px;
+}
+.big{
+    display: flex;
+    justify-content: space-around;
+}
+.box1{
+    width: 500px;
+}
+.footer{
+    background-color: rgb(211, 5, 5);
+    height: 90px;
+}
+.one:hover{
+    box-shadow: 5px 5px 10px 5px rgb(134, 6, 6);
+    transform: translateY(5px);
+}
+@media (max-width:700px) {
+    .navb{
+        height: 40px;
+    }
+    li{
+        font-size: 16px;
+        padding-left: 8px;
+        margin-right: 2px;
+        margin-left: 2px;
+    }
+    .inav{
+        height: 39px;
+        width: 44px;
+        border-radius: 50%;
+        margin-left: 50px;   
+    }
+    input{
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 35px;
+     background-size: 35px;
+     margin-right: 45px;
+     width: 180px;
+    }
+    .slide{
+    height: 420px;
+}
+.slih5{
+    font-size: 25px;
+}
+    p{
+        font-size: 14px;
+    }
+.iabo{
+    height: 330px;
+    width: 360px;
+}
+.there{
+   font-size: 22px;
+}
+.head4{
+    font-size: 12px;
+}
+.box1{
+    margin-left: 13px;
+}
+.chef{
+    width: 250px;
+    height: 190px;
+}
+.one{
+    width: 530px;
+    padding-bottom: 2px;
+    padding-top: 2px;
+    display: flex;
+    margin-bottom: 15px;
+    margin-left: 80px;
+}
+.flex{
+    margin-top: 10px;
+}
+.big{
+    flex-direction: column;
+}
+.info{
+    font-size: 17px;
+}
+}
+@media (min-width:700px) {
+    .navb{
+        height: 50px;
+    }
+    li{
+        font-size: 28px;
+        padding-left: 8px;
+        margin-right: 7px;
+        margin-left: 8px;
+    }
+    .inav{
+        height: 50px;
+        width: 47px;
+        border-radius: 50%;
+        margin-left: 38px;   
+    }
+    input{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 35px;
+     background-size: 40px;
+     margin-right: 20px;
+     width: 240px;
+    }
+    .slide{
+    height: 480px;
+}
+.slih5{
+    font-size: 35px;
+}
+    p{
+        font-size: 17px;
+    }
+.iabo{
+    height: 380px;
+    width: 440px;
+}
+.there{
+   font-size: 28px;
+}
+.head4{
+    font-size: 15px;
+}
+.box1{
+    margin-left: 22px;
+}
+
+.flex{
+    margin-top: 10px;
+}
+.big{
+    flex-wrap: wrap;
+}
+.info{
+    font-size: 14px;
+}
+.chef{
+    width: 150px;
+    height: 170px;
+}
+.one{
+    width: 400px;
+    padding-bottom: 2px;
+    padding-top: 1px;
+    display: flex;
+    margin-bottom: 15px;
+    margin-left: 20px;
+}
+h3{
+    font-size: 14px;
+}
+}
+@media (min-width:900px) {
+    .navb{
+    background-color: rgb(211, 5, 5);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 3px 4px 5px rgb(41, 40, 40);
+}
+li{
+    font-size: 30px;
+    float: left;
+    padding-left: 30px;
+    margin-left: 50px;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 5px rgb(53, 49, 49);
+}
+.inav{
+    margin-left: 70px;
+    border-radius: 30px;
+    box-shadow: 3px 3px 5px rgb(134, 6, 6);
+}
+input{
+    padding: 7px 7px 7px 45px;
+    border: none;
+    box-shadow: 2px 3px 4px rgb(41, 40, 40);
+    border-radius: 30px;
+    margin-right: 30px;
+    background-image: url(png-clipart-computer-icons-magnifying-glass-magnifying-glass-cartoon-glass-circle.png);
+    background-position: 1px;
+    background-repeat: no-repeat;
+    background-size: 50px;
+}
+.slide{
+    height: 540px;
+}
+.slih5{
+    font-size: 40px;
+    text-shadow: 3px 4px 5px  black;
+    text-transform: capitalize;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+p{
+    text-transform: capitalize;
+    font-size: 20px;
+}
+.iabo{
+    height: 450px;
+    width: 680px;
+}
+.main{
+    display: flex;
+    justify-content: space-around;
+}
+.head4{
+    color: rgb(158, 4, 4);
+    font-size: 19px;
+}
+.chef{
+    width: 300px;
+    height: 160px;
+    border-radius: 30px;
+}
+.one{
+    width: 300px;
+    box-shadow: 5px 5px 10px 5px rgb(124, 116, 116);
+    display: block;
+    border-radius: 30px;
+    text-align: center;
+    padding-bottom: 27px;
+}
+h1{
+    text-transform: capitalize;
+    font-size: 32px;
+}
+.there{
+    font-size: 35px;
+}
+.big{
+    display: flex;
+    justify-content: space-around;
+}
+.box1{
+    width: 500px;
+    margin-top: 10px;
+}
+.info{
+    font-size: 17px;
+}
+}
